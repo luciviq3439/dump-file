@@ -1,0 +1,38 @@
+String = get_MaxJumpHeight
+name   = High Jump
+
+
+String = get_InSwapWeaponCD
+name   = fast GUN
+
+
+String = ADBBMDMEFNO
+name   = DoubleGun
+
+
+String = public float GetScatterRate() { }
+name   = no recoil
+
+
+String = public virtual bool IsSightingUIAvailable() { }
+name   = No Scope
+
+
+String = public float get_FSModeUseMedikitFasterRate() { }
+name   = Fast Medkit 2.25s
+
+
+String = public static bool get_ResetGuest() { }
+name   = Reset_Guest
+
+
+String = public Boolean get_IsSwimSurf() { }
+name   = Camera Hack
+
+
+String = public Boolean IsFreeMove() { }
+name   = Run Shoot
+
+
+String = public Boolean get_InSwapWeaponCD() { }
+name   = Change weapon 1s
